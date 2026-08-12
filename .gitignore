@@ -1,3 +1,4 @@
 /build/
 /out/
 /libs/*.jar
+/libs/.nfrt-cache/

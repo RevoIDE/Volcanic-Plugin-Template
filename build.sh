@@ -12,6 +12,13 @@ shopt -s nullglob
 jars=("$libs_dir"/*.jar)
 shopt -u nullglob
 
+jars=("${jars[@]/*-sources.jar}")
+compile_jars=()
+for jar in "${jars[@]}"; do
+    [ -n "$jar" ] && compile_jars+=("$jar")
+done
+jars=("${compile_jars[@]}")
+
 if [ ${#jars[@]} -eq 0 ]; then
     echo "No jars found in $libs_dir, see libs/README.md for what to put there." >&2
     exit 1

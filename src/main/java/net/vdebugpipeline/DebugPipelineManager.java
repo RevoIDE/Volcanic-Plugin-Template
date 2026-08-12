@@ -1,6 +1,8 @@
 package net.vdebugpipeline;
 
 import net.vdebugpipeline.pipeline.DebugOverlayPipeline;
+import net.vulkanmod.render.chunk.build.thread.ThreadBuilderPack;
+import net.vulkanmod.render.vertex.CustomVertexFormat;
 import net.vulkanmod.vulkan.shader.PipelineManager;
 import net.vulkanmod.vulkan.shader.pipeline.PipelineRegistry;
 
@@ -14,6 +16,9 @@ public final class DebugPipelineManager extends PipelineManager {
     @Override
     public void init() {
         PipelineRegistry.register(DebugOverlayPipeline.class);
+        ThreadBuilderPack.defaultTerrainBuilderConstructor();
+
+        setTerrainVertexFormat(CustomVertexFormat.COMPRESSED_TERRAIN);
     }
 
     /**

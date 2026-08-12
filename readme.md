@@ -13,7 +13,8 @@ It provides a consistent API to create custom shaders or compatibility layers.
 # How to use it ?
 
 Please first read the [libs guide](libs/README.md) to understand form classpaths.
-Then just apply your modifications and run `build.sh` to build the plugin jar.
+Then run configure.sh to generate neoforge and Mojmaps stub.
+Then apply your modifications and run `build.sh` to build the plugin jar.
 
 # Authors
 
