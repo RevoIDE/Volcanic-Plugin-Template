@@ -5,7 +5,7 @@ import net.vulkanmod.plugin.RenderPipelinePlugin;
 import net.vulkanmod.render.framegraph.FrameGraphImpl;
 import net.vulkanmod.vulkan.shader.PipelineManager;
 
-/** Entry point discovered via {@code META-INF/services/net.vulkanmod.render.plugin.RenderPipelinePlugin}. */
+/** Entry point discovered via {@code META-INF/services/net.vulkanmod.plugin.RenderPipelinePlugin}. */
 public final class DebugPipelinePlugin implements RenderPipelinePlugin {
     @Override
     public String id() {
