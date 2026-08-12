@@ -21,5 +21,5 @@ public final class DebugOverlayPass {
     @Input("shadowtex1") Texture shadow1;
     @Input("shadowtex2") Texture shadow2;
 
-    @Output("swapchain") Texture out;
+    @Output("swapchain") Texture out; // "swapchain" is the final output of the pass to be displayed on screen
 }
